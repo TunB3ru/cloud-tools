@@ -1,0 +1,29 @@
+==============================
+  SYSTEM HEALTH CHECK REPORT
+==============================
+
+Hostname: ubuntuserver-x
+Date: Mon 28 Dec 18:56:19 UTC 2026
+Uptime: up 8 minutes
+
+--- CPU Load ---
+Load Average: 0.23 0.56 0.32
+
+--- Memory Usage ---
+Used: 1317MB / 7894MB (16.7%)
+
+--- Disk Usage ---
+Root partition: 44% used
+Status: OK
+
+--- Top 5 Processes by Memory ---
+USER       %MEM%  COMMAND
+tunberu    4.8%   /usr/bin/gnome-shell
+tunberu    1.2%   /usr/libexec/mutter-x11-frames
+root       1.1%   /usr/bin/dockerd
+tunberu    1.0%   /usr/libexec/gsd-xsettings
+tunberu    0.8%   /usr/bin/Xwayland
+
+==============================
+  Health check complete.
+==============================
